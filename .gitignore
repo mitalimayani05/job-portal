@@ -1,0 +1,24 @@
+# Java / Spring Boot
+target/
+*.class
+*.jar
+*.war
+*.log
+.mvn/
+!.mvn/wrapper/maven-wrapper.jar
+
+# IntelliJ / VS Code
+.idea/
+*.iml
+.vscode/
+
+# Node / React
+node_modules/
+dist/
+.env
+.env.local
+.DS_Store
+npm-debug.log*
+
+# MongoDB / MySQL
+*.sql.bak
